@@ -1,0 +1,27 @@
+{
+    "name": "ai-content-creation",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@gradio/client": "^2.1.0",
+        "docx": "^9.6.1",
+        "file-saver": "^2.0.5",
+        "framer-motion": "^11.0.8",
+        "jspdf": "^4.2.0",
+        "lucide-react": "^0.358.0",
+        "mermaid": "^10.9.5",
+        "ngrok": "^5.0.0-beta.2",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.2.1",
+        "vite": "^8.0.5"
+    }
+}
