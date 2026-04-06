@@ -87,7 +87,10 @@ async def rate_limit_middleware(request: Request, call_next):
     return await call_next(request)
 
 # ── SQLite Database ────────────────────────────────────────────────────
-DB_PATH = os.path.join(os.path.dirname(__file__), "studio.db")
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/studio.db"
+else:
+    DB_PATH = os.path.join(os.path.dirname(__file__), "studio.db")
 
 def init_db():
     conn = sqlite3.connect(DB_PATH)
